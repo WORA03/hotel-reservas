@@ -1,0 +1,121 @@
+body {
+  font-family: Calibri, Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #1f2d3d;
+}
+
+header {
+  background: linear-gradient(135deg, #0f4c5c, #1a6b7a);
+  color: #fff;
+  padding: 1.2rem 2rem;
+}
+
+header h1 { margin: 0; font-size: 1.8rem; }
+header p { margin: 0.2rem 0 0; opacity: 0.85; }
+
+nav {
+  background: #ffffff;
+  border-bottom: 1px solid #dde2e6;
+  padding: 0.5rem 2rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #1f2d3d;
+  border-radius: 6px;
+}
+
+.tab-btn.activo {
+  background: #0f4c5c;
+  color: #fff;
+}
+
+main { padding: 1.5rem 2rem; }
+
+.pestana { display: none; }
+.pestana.activo { display: block; }
+
+.formulario {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.formulario input, .formulario select {
+  padding: 0.5rem;
+  border: 1px solid #c6d0d8;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+button {
+  background: #0f4c5c;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:hover { background: #123e4a; }
+button.danger { background: #b23a3a; }
+button.danger:hover { background: #942f2f; }
+button.mini { padding: 0.3rem 0.7rem; font-size: 0.8rem; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+  text-align: left;
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid #e6eaee;
+  font-size: 0.92rem;
+}
+
+th { background: #eef2f5; }
+
+.estado {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.estado.pendiente { background: #fff3cd; color: #856404; }
+.estado.confirmada { background: #d4edda; color: #155724; }
+.estado.cancelada { background: #f8d7da; color: #721c24; }
+.estado.completada { background: #d1ecf1; color: #0c5460; }
+
+.mensaje { margin: 0.5rem 0; font-weight: bold; }
+.mensaje.ok { color: #155724; }
+.mensaje.error { color: #b23a3a; }
+
+#rep-resultado {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  font-size: 1rem;
+}
+
+#rep-resultado .numero { font-size: 1.6rem; font-weight: bold; color: #0f4c5c; }

@@ -1,0 +1,42 @@
+{
+  "name": "hotel-seremo-reservas",
+  "version": "1.0.0",
+  "description": "Sistema de Gestión de Reservas - Hotel Sereno (Proyecto Final Programación III)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node src/seed.js",
+    "test": "jest --silent",
+    "test:verbose": "jest",
+    "pdf": "node scripts/generar-pdf.js"
+  },
+  "keywords": [
+    "hotel",
+    "reservas",
+    "express",
+    "nodejs",
+    "programacion-iii"
+  ],
+  "author": "Wellin Osvaldo Romero Alcantara - 20210598",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "marked": "^18.0.9",
+    "puppeteer-core": "^25.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "setupFiles": [
+      "<rootDir>/tests/setup.js"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "routes/**/*.js"
+    ]
+  }
+}

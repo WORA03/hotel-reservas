@@ -1,0 +1,7 @@
+node_modules/
+data/db.json
+data/test-db.json
+data/debug-db.json
+*.log
+.vscode/
+.DS_Store
