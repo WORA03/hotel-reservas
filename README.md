@@ -38,6 +38,7 @@ hotel-reservas/
 ```bash
 npm install
 npm start
+node server.js
 ```
 
 Abrir en el navegador: http://localhost:3000
@@ -53,6 +54,7 @@ npm run seed
 ```bash
 npm test                 # suite completa (38 casos)
 npm run test:verbose     # muestra cada caso
+node node_modules/jest/bin/jest.js
 ```
 
 Resultado esperado: **38/38 casos aprobados** (evidencia en `docs/evidencia-pruebas/`).
