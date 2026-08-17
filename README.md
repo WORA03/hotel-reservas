@@ -82,8 +82,8 @@ Resultado esperado: **38/38 casos aprobados** (evidencia en `docs/evidencia-prue
 
 | Entregable | Enlace |
 | --- | --- |
-| Repositorio | https://github.com/TU_USUARIO/hotel-sereno-reservas |
-| Jira (historias) | https://TU_SITIO.atlassian.net/jira/software/projects/HSE/boards/1 |
+| Repositorio | https://github.com/WORA03/hotel-reservas |
+| Jira (historias) | https://itla-team-p3-c226.atlassian.net/jira/software/projects/WORA/boards/5|
 | Pruebas automatizadas | `tests/` de este repositorio |
 
 > Acceso concedido a `ktejada@itla.edu.do` y `20186927@itla.edu.do` antes del cierre de la tarea.
